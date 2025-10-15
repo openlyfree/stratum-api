@@ -33,7 +33,6 @@ Send HTTP requests or just use the app
 - `GET /server/{name}/{setting}/{newval}` - Update a server property
 - `GET /server/{name}/console` - Get server console output
 - `GET /server/{name}/command/{cmdToRun}` - Execute a command on a running server
-
 - The lion doesnt concern himself with http methods other than GET he probably will later tho
 
 
@@ -45,3 +44,4 @@ Send HTTP requests or just use the app
 - Get server jars properly
 - Add the ability to pick versions
 - Organize code better
+- Fix the native compiling graalvm thing 
