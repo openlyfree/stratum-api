@@ -1,10 +1,10 @@
 # Stratum API
 
 - Creates MC Servers
-- Lets you manage them via the app
+- Lets you manage them via the app: https://github.com/openlyfree/stratum-host
 - I hope this is atleast slightly usable
 - Don't use this its very insecure and not finished
-- Made for Stratum, the server management app I made
+- Made for Stratum, the minecraft server management app I made
 
 ## Setup
 
